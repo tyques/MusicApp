@@ -13,11 +13,9 @@
 
     <fragment
         android:id="@+id/localTracksFragment"
-        android:name="com.example.musicapp.presentation.fragments.ApiTracksFragment"
+        android:name="com.example.musicapp.presentation.fragments.LocalTracksFragment"
         android:label="Local Music"
-        tools:layout="@layout/fragment_track_list">
-        <!-- В коде можно переиспользовать фрагмент или создать LocalTracksFragment -->
-    </fragment>
+        tools:layout="@layout/fragment_track_list" />
 
     <fragment
         android:id="@+id/playerFragment"
@@ -25,7 +23,6 @@
         android:label="Player"
         tools:layout="@layout/fragment_player" />
 
-    <!-- Глобальный экшен для перехода в плеер отовсюду -->
     <action
         android:id="@+id/action_global_playerFragment"
         app:destination="@id/playerFragment"
