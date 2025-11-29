@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/apiTracksFragment"
+        android:icon="@drawable/ic_cloud"
+        android:title="Deezer API" />
+
+    <item
+        android:id="@+id/localTracksFragment"
+        android:icon="@drawable/ic_download_done"
+        android:title="My Music" />
+</menu>
